@@ -1,0 +1,3 @@
+0|Beber
+1|Comer
+1|Salir de compras
