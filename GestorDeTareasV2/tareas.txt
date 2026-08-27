@@ -1,3 +1,6 @@
 0|Beber
 1|Comer
 1|Salir de compras
+0|Leer
+0|Cocinar
+1|Hacer la tarea del curso de Python
